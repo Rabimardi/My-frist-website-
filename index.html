@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>Murmu Sports</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background-color: #f4f4f4;
+    }
+    h1 {
+      color: green;
+    }
+    button {
+      background-color: blue;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+    .contact {
+      margin-top: 20px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>মুরমু স্পোর্টস</h1>
+  <p>ডেউচা, বাসস্ট্যান্ড, বীরভূম</p>
+
+  <p>
+    এখানে ক্রিকেট, ফুটবল, ব্যাট, বল, জার্সি, জুতো <br>
+    ও অন্যান্য স্পোর্টস সামগ্রী সুলভ মূল্যে পাওয়া যায়।
+  </p>
+
+  <button onclick="showContact()">Contact</button>
+
+  <div class="contact" id="contactInfo"></div>
+
+  <script>
+    function showContact() {
+      document.getElementById("contactInfo").innerHTML =
+        "📞 Phone: 918116289748,8927634087 <br> 📍 Address: ডেউচা, বাসস্ট্যান্ড, বীরভূম";
+    }
+  </script>
+
+</body>
+</html>
